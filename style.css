@@ -20,7 +20,7 @@ body {
       radial-gradient(80% 50% at 20% 20%, #c0824334 10%, #0000 25%),
     radial-gradient(140% 50% at 90% 45%, #c0824324 10%, #0000 15%),
     radial-gradient(100% 50% at 70% 50%, #c0824324 10%, #0000 15%),
-    /* base */ linear-gradient(to top right, #0001, #ffc5), #f0a274;
+     linear-gradient(to top right, #0001, #ffc5), #f0a274;
 }
 
 article {
