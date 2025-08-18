@@ -17,10 +17,10 @@ body {
     radial-gradient(60% 3% at 50% 0, #c631 80%, #0000 0) 0% 10% / 70% 7.5%
       repeat-y,
     radial-gradient(40% 4% at 70% 5%, #b521 80%, #0000 0) 100% 2% / 70% 5%,
-      radial-gradient(80% 50% at 20% 20%, #c0824334 10%, #0000 25%),
+    radial-gradient(80% 50% at 20% 20%, #c0824334 10%, #0000 25%),
     radial-gradient(140% 50% at 90% 45%, #c0824324 10%, #0000 15%),
     radial-gradient(100% 50% at 70% 50%, #c0824324 10%, #0000 15%),
-     linear-gradient(to top right, #0001, #ffc5), #f0a274;
+    linear-gradient(to top right, #0001, #ffc5), #f0a274;
 }
 
 article {
